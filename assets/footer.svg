@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-labelledby="t">
+<title id="t">Keep building. Keep learning. Keep shipping.</title>
+<defs><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0b1220" stop-opacity="0"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#0b1220" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 18H1000" stroke="url(#line)" stroke-width="2"/>
+<text x="500" y="63" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#93c5fd" letter-spacing="2">KEEP BUILDING. KEEP LEARNING. KEEP SHIPPING.</text>
+<circle cx="170" cy="60" r="3" fill="#38bdf8"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="830" cy="60" r="3" fill="#818cf8"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="500" y="91" text-anchor="middle" font-family="monospace" font-size="11" fill="#64748b">JESLITO G. · @JESLITO30</text>
+</svg>

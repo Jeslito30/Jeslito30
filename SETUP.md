@@ -10,7 +10,6 @@ Jeslito30/
 ├── SETUP.md                   # This guide
 ├── assets/
 │   ├── banner.svg             # Animated hero banner
-│   ├── tech-stack.svg         # Categorized technology stack card
 │   ├── metrics.svg            # Developer focus strip
 │   └── footer.svg             # Closing footer
 └── scripts/
@@ -78,12 +77,11 @@ Option B — set each description and topic list manually in **Repository → Ab
 ## 4. Customize the README
 
 - **Featured projects:** confirm each description, replace any project link with the actual public repository URL, and remove projects you no longer want to highlight.
-- **Tech stack:** edit `assets/tech-stack.svg` to add or remove tools you can confidently discuss.
+- **Tech stack:** edit the Shields.io badge rows in the **Tech I work with** section to add or remove tools you can confidently discuss. Badge logos use Simple Icons slugs via `logo=<slug>` and brand colors; copy an existing badge line as a template.
 - **Contact links:** add LinkedIn, email, or portfolio badges in the **Let's connect** section once those links exist.
 - **Stats cards:** the README uses third-party services:
   - GitHub Profile Summary Cards — `github-profile-summary-cards.vercel.app`
   - GitHub Readme Activity Graph — `github-readme-activity-graph.vercel.app`
-  - GitHub Readme Streak Stats — `streak-stats.demolab.com`
   - Shields.io badges — `img.shields.io`
 
   These services can be rate-limited or temporarily unavailable; they are not official GitHub metrics. The previous `github-readme-stats.vercel.app` cards were replaced because that deployment was paused (`503`).

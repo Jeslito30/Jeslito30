@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
+<title id="title">About Jeslito G. Geverola</title>
+<desc id="desc">Visual profile card: Jeslito G. Geverola, Information Technology student and developer from Davao Oriental, Philippines (UTC+8), studying BS Information Technology at Davao Oriental State University. Focus areas: Full-Stack, Mobile, IoT, Security. Currently building, learning, and shipping. Beyond code: networking, Linux, security, reverse engineering, binary exploitation.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1220"/>
+    <stop offset="1" stop-color="#101b33"/>
+  </linearGradient>
+  <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0f172a"/>
+    <stop offset="1" stop-color="#0b1426"/>
+  </linearGradient>
+  <linearGradient id="avatar" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#38bdf8"/>
+    <stop offset=".55" stop-color="#3b82f6"/>
+    <stop offset="1" stop-color="#818cf8"/>
+  </linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M30 0H0V30" fill="none" stroke="#7dd3fc" stroke-opacity=".06" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect width="1000" height="440" rx="24" fill="url(#bg)"/>
+<rect width="1000" height="440" rx="24" fill="url(#grid)"/>
+<rect x=".75" y=".75" width="998.5" height="438.5" rx="23.5" fill="none" stroke="#243b5f"/>
+
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="36" y="42" fill="#7dd3fc" font-size="11.5" font-weight="700" letter-spacing="3">ABOUT</text>
+  <text x="964" y="42" text-anchor="end" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.2">JESLITO G. GEVEROLA · PROFILE</text>
+</g>
+
+<!-- Identity -->
+<g font-family="Arial, Helvetica, sans-serif">
+  <rect x="36" y="60" width="536" height="164" rx="16" fill="url(#tile)" stroke="#1e3557"/>
+  <circle cx="92" cy="116" r="30" fill="url(#avatar)"/>
+  <text x="92" y="123" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="800">JG</text>
+  <text x="138" y="106" fill="#f8fafc" font-size="25" font-weight="800" letter-spacing="-.3">Jeslito G. Geverola</text>
+  <text x="138" y="130" fill="#94a3b8" font-size="13">Information Technology Student · Developer</text>
+
+  <g font-size="11" font-weight="600" text-anchor="middle">
+    <rect x="138" y="152" width="86" height="28" rx="8" fill="#16233a" stroke="#2b4a75"/>
+    <text x="181" y="170" fill="#dbeafe">Full-Stack</text>
+    <rect x="232" y="152" width="66" height="28" rx="8" fill="#16233a" stroke="#2b4a75"/>
+    <text x="265" y="170" fill="#dbeafe">Mobile</text>
+    <rect x="306" y="152" width="48" height="28" rx="8" fill="#16233a" stroke="#2b4a75"/>
+    <text x="330" y="170" fill="#dbeafe">IoT</text>
+    <rect x="362" y="152" width="76" height="28" rx="8" fill="#16233a" stroke="#2b4a75"/>
+    <text x="400" y="170" fill="#dbeafe">Security</text>
+  </g>
+
+  <circle cx="143" cy="202" r="3" fill="#38bdf8"/>
+  <text x="154" y="206" fill="#7dd3fc" font-size="11.5">Davao Oriental, Philippines · UTC+8</text>
+</g>
+
+<!-- Education -->
+<g font-family="Arial, Helvetica, sans-serif">
+  <rect x="588" y="60" width="376" height="164" rx="16" fill="url(#tile)" stroke="#1e3557"/>
+  <text x="612" y="88" fill="#7dd3fc" font-size="10.5" font-weight="700" letter-spacing="1.8">EDUCATION</text>
+  <rect x="900" y="74" width="42" height="42" rx="11" fill="#16233a" stroke="#2b4a75"/>
+  <g fill="none" stroke="#7dd3fc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M909 92L921 85L933 92L921 99Z"/>
+    <path d="M913 95V102C917 105 925 105 929 102V95"/>
+    <path d="M931 93V102"/>
+  </g>
+  <text x="612" y="128" fill="#f8fafc" font-size="16.5" font-weight="700">BS Information Technology</text>
+  <text x="612" y="150" fill="#94a3b8" font-size="12.5">Davao Oriental State University</text>
+  <path d="M612 168H940" stroke="#1e3557"/>
+  <circle cx="617" cy="191" r="3" fill="#38bdf8"/>
+  <text x="628" y="195" fill="#7dd3fc" font-size="11.5">Davao Oriental, Philippines</text>
+  <rect x="846" y="177" width="94" height="26" rx="8" fill="#16233a" stroke="#2b4a75"/>
+  <text x="893" y="194" text-anchor="middle" fill="#dbeafe" font-size="10.5" font-weight="600">IT Student</text>
+</g>
+
+<!-- Currently -->
+<g font-family="Arial, Helvetica, sans-serif">
+  <rect x="36" y="240" width="454" height="164" rx="16" fill="url(#tile)" stroke="#1e3557"/>
+  <text x="60" y="268" fill="#7dd3fc" font-size="10.5" font-weight="700" letter-spacing="1.8">CURRENTLY</text>
+  <circle cx="68" cy="300" r="4.5" fill="#34d399">
+    <animate attributeName="opacity" values="1;.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="82" y="305" fill="#f8fafc" font-size="15.5" font-weight="700">Building, learning &amp; shipping</text>
+  <text x="60" y="332" fill="#94a3b8" font-size="12.5">Turning real-world needs into practical software.</text>
+  <g font-size="10.5" font-weight="600" text-anchor="middle">
+    <rect x="60" y="352" width="138" height="26" rx="8" fill="#16233a" stroke="#2b4a75"/>
+    <text x="129" y="369" fill="#dbeafe">One project at a time</text>
+    <rect x="208" y="352" width="132" height="26" rx="8" fill="#0e2a24" stroke="#1f6f5c"/>
+    <circle cx="223" cy="365" r="3" fill="#34d399"/>
+    <text x="282" y="369" fill="#86efac">Open to collaborate</text>
+  </g>
+</g>
+
+<!-- Beyond the code -->
+<g font-family="Arial, Helvetica, sans-serif">
+  <rect x="506" y="240" width="458" height="164" rx="16" fill="url(#tile)" stroke="#1e3557"/>
+  <text x="530" y="268" fill="#7dd3fc" font-size="10.5" font-weight="700" letter-spacing="1.8">BEYOND THE CODE</text>
+  <rect x="900" y="252" width="40" height="40" rx="10" fill="#16233a" stroke="#2b4a75"/>
+  <text x="920" y="277" text-anchor="middle" fill="#7dd3fc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700">&gt;_</text>
+  <g font-size="10.5" font-weight="600" text-anchor="middle">
+    <rect x="530" y="288" width="92" height="28" rx="8" fill="#16233a" stroke="#2b4a75"/>
+    <text x="576" y="306" fill="#dbeafe">Networking</text>
+    <rect x="632" y="288" width="58" height="28" rx="8" fill="#16233a" stroke="#2b4a75"/>
+    <text x="661" y="306" fill="#dbeafe">Linux</text>
+    <rect x="700" y="288" width="76" height="28" rx="8" fill="#16233a" stroke="#2b4a75"/>
+    <text x="738" y="306" fill="#dbeafe">Security</text>
+    <rect x="530" y="326" width="148" height="28" rx="8" fill="#101d36" stroke="#26456f"/>
+    <text x="604" y="344" fill="#bfdbfe">Reverse Engineering</text>
+    <rect x="690" y="326" width="148" height="28" rx="8" fill="#101d36" stroke="#26456f"/>
+    <text x="764" y="344" fill="#bfdbfe">Binary Exploitation</text>
+  </g>
+  <text x="530" y="384" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">understanding systems under the hood</text>
+</g>
+
+<path d="M24 380V416H60M940 24H976V60" fill="none" stroke="#3b82f6" stroke-width="2" opacity=".55"/>
+</svg>

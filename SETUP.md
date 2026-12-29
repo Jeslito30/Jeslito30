@@ -10,8 +10,15 @@ Jeslito30/
 ├── SETUP.md                   # This guide
 ├── assets/
 │   ├── banner.svg             # Animated hero banner
-│   ├── metrics.svg            # Developer focus strip
-│   └── footer.svg             # Closing footer
+│   ├── about.svg              # Visual about / profile bento card
+│   ├── footer.svg             # Closing footer
+│   └── projects/              # Visual project cards (linked SVG cards)
+│       ├── project-d.svg
+│       ├── schedify.svg
+│       ├── media-streaming.svg
+│       ├── more-projects.svg
+│       ├── vouchedu.svg
+│       └── zentra.svg
 └── scripts/
     └── update-repo-metadata.sh  # Optional: set repo descriptions & topics via API
 ```
@@ -38,7 +45,7 @@ Open **GitHub → Settings → Public profile**:
 - **Name:** `Jeslito G. Geverola`
 - **Bio (suggested):** `IT student · Full-Stack & Mobile Developer · Flutter, React Native, Node.js, Supabase · Building IoT systems`
 - **Location:** `Davao Oriental, Philippines`
-- **Website / social links:** add your portfolio, LinkedIn, or email when available. You can then add matching badges to the README under **Let's connect**.
+- **Website / social links:** add your portfolio, LinkedIn, or email when available. You can then add matching badges next to the action badges beneath the banner.
 - **Profile picture:** use a clear, recent photo or a consistent personal logo.
 
 ### Pin your best repositories
@@ -76,16 +83,13 @@ Option B — set each description and topic list manually in **Repository → Ab
 
 ## 4. Customize the README
 
-- **Featured projects:** confirm each description, replace any project link with the actual public repository URL, and remove projects you no longer want to highlight.
-- **Tech stack:** edit the Shields.io badge rows in the **Tech I work with** section to add or remove tools you can confidently discuss. Badge logos use Simple Icons slugs via `logo=<slug>` and brand colors; copy an existing badge line as a template.
-- **Contact links:** add LinkedIn, email, or portfolio badges in the **Let's connect** section once those links exist.
-- **Stats cards:** the README uses third-party services:
-  - GitHub Profile Summary Cards — `github-profile-summary-cards.vercel.app`
-  - GitHub Readme Activity Graph — `github-readme-activity-graph.vercel.app`
-  - Shields.io badges — `img.shields.io`
-
-  These services can be rate-limited or temporarily unavailable; they are not official GitHub metrics. The previous `github-readme-stats.vercel.app` cards were replaced because that deployment was paused (`503`).
-- **SVG assets:** the banner and footer use lightweight SVG/SMIL animation. Some clients may show them statically or sanitize animation; the artwork still has a clean static fallback. Keep SVGs self-contained (no external fonts, images, or scripts) so GitHub's image proxy can serve them.
+- **Visual profile:** the README is intentionally visual and minimal — no paragraphs or stats sections. It is built from SVG components: banner, about card, tech badges, project cards, and footer.
+- **Featured projects:** each project is an SVG card in `assets/projects/`. Edit the SVG to change wording or stack chips, update the repository link in `README.md`, or remove the `<a>` wrapper / card you no longer want to highlight. `vouchedu.svg` and `zentra.svg` are intentionally unlinked private prototypes.
+- **About card:** edit `assets/about.svg` to update focus areas, education details, or status chips.
+- **Tech stack:** edit the Shields.io badge rows in the middle block of `README.md` to add or remove tools you can confidently discuss. Badge logos use Simple Icons slugs via `logo=<slug>` and brand colors; copy an existing badge line as a template. Blank lines separate badge rows.
+- **Action badges:** add LinkedIn, email, or portfolio badges alongside the existing repository/follow badges once those links exist.
+- **External services:** the README only depends on Shields.io (`img.shields.io`) for the badges and GitHub's image proxy for local SVG assets — no third-party stats cards.
+- **SVG assets:** keep SVGs self-contained (no external fonts, images, or scripts) so GitHub's image proxy can serve them. The banner and about card use lightweight SVG/SMIL animation; some clients may show them statically.
 
 ## 5. Preview locally
 
@@ -93,11 +97,10 @@ Option B — set each description and topic list manually in **Repository → Ab
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000> to inspect individual SVG assets, or push a branch and check the rendered profile on GitHub. GitHub's Markdown rendering (tables, badges, image proxy) is the final source of truth.
+Then open <http://localhost:8000> to inspect individual SVG assets (for example `assets/about.svg` or `assets/projects/project-d.svg`), or push a branch and check the rendered profile on GitHub. GitHub's Markdown rendering (badges, image proxy, responsive `<img>` scaling) is the final source of truth.
 
 ## 6. Notes
 
 - The profile README and assets are public because the repository is public.
 - Do not put passwords, API keys, access tokens, or private information in this repository.
 - Never commit your `GH_TOKEN`; keep it only in your shell environment.
-- Language cards report repository language data and may not fully represent all code you have written.

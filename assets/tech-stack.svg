@@ -1,18 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="t d">
-<title id="t">Technology stack</title><desc id="d">A dark card showing development technologies and tools.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1628"/><stop offset="1" stop-color="#111f3b"/></linearGradient></defs>
-<rect width="1000" height="210" rx="18" fill="url(#g)" stroke="#263b5c"/>
-<text x="30" y="38" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">TOOLS OF THE TRADE</text>
-<g font-family="Arial,sans-serif" font-size="15" font-weight="600">
-  <g transform="translate(30 62)"><rect width="150" height="52" rx="10" fill="#142b48" stroke="#2563eb"/><text x="75" y="32" text-anchor="middle" fill="#dbeafe">Dart</text></g>
-  <g transform="translate(195 62)"><rect width="150" height="52" rx="10" fill="#142b48" stroke="#2563eb"/><text x="75" y="32" text-anchor="middle" fill="#dbeafe">Flutter</text></g>
-  <g transform="translate(360 62)"><rect width="150" height="52" rx="10" fill="#142b48" stroke="#2563eb"/><text x="75" y="32" text-anchor="middle" fill="#dbeafe">JavaScript</text></g>
-  <g transform="translate(525 62)"><rect width="150" height="52" rx="10" fill="#142b48" stroke="#2563eb"/><text x="75" y="32" text-anchor="middle" fill="#dbeafe">Node.js</text></g>
-  <g transform="translate(690 62)"><rect width="150" height="52" rx="10" fill="#142b48" stroke="#2563eb"/><text x="75" y="32" text-anchor="middle" fill="#dbeafe">Supabase</text></g>
-  <g transform="translate(855 62)"><rect width="115" height="52" rx="10" fill="#142b48" stroke="#2563eb"/><text x="57" y="32" text-anchor="middle" fill="#dbeafe">Git</text></g>
-  <g transform="translate(110 132)"><rect width="170" height="48" rx="10" fill="#10263b" stroke="#0ea5e9"/><text x="85" y="30" text-anchor="middle" fill="#bae6fd">Docker</text></g>
-  <g transform="translate(305 132)"><rect width="170" height="48" rx="10" fill="#10263b" stroke="#0ea5e9"/><text x="85" y="30" text-anchor="middle" fill="#bae6fd">MQTT</text></g>
-  <g transform="translate(500 132)"><rect width="170" height="48" rx="10" fill="#10263b" stroke="#0ea5e9"/><text x="85" y="30" text-anchor="middle" fill="#bae6fd">Grafana</text></g>
-  <g transform="translate(695 132)"><rect width="195" height="48" rx="10" fill="#10263b" stroke="#0ea5e9"/><text x="97" y="30" text-anchor="middle" fill="#bae6fd">InfluxDB · Linux</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="296" viewBox="0 0 1000 296" role="img" aria-labelledby="t d">
+<title id="t">Technology stack</title>
+<desc id="d">Dark card grouping tools into three columns: Mobile and Frontend (Flutter, Dart, React Native, Expo, JavaScript, TypeScript), Backend and Cloud (Node.js, Express, PHP, Supabase, Firebase, Python, SQL), and Infrastructure and Data (Docker, MQTT, Linux, InfluxDB, Grafana, WireGuard, Git).</desc>
+<defs>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0d1117"/>
+    <stop offset="1" stop-color="#0f172a"/>
+  </linearGradient>
+</defs>
+
+<rect width="1000" height="296" rx="20" fill="url(#card)" stroke="#2e343b"/>
+<text x="32" y="42" fill="#7dd3fc" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3">TECH STACK</text>
+<text x="968" y="42" text-anchor="end" fill="#8b949e" font-family="Arial, Helvetica, sans-serif" font-size="12">Tools I use to build, ship, and operate software</text>
+<path d="M32 60H968" stroke="#21262d"/>
+
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+  <!-- Column 1 -->
+  <rect x="32" y="76" width="312" height="184" rx="14" fill="#0f172a" stroke="#1f3350"/>
+  <circle cx="54" cy="100" r="4" fill="#38bdf8"/>
+  <text x="68" y="105" text-anchor="start" fill="#7dd3fc" font-size="12" font-weight="700" letter-spacing="1.6">MOBILE &amp; FRONTEND</text>
+  <g fill="#16233a" stroke="#2b4a75">
+    <rect x="48" y="122" width="84" height="30" rx="8"/>
+    <rect x="142" y="122" width="66" height="30" rx="8"/>
+    <rect x="48" y="162" width="124" height="30" rx="8"/>
+    <rect x="182" y="162" width="72" height="30" rx="8"/>
+    <rect x="48" y="202" width="104" height="30" rx="8"/>
+    <rect x="162" y="202" width="106" height="30" rx="8"/>
+  </g>
+  <g fill="#dbeafe">
+    <text x="90" y="142">Flutter</text>
+    <text x="175" y="142">Dart</text>
+    <text x="110" y="182">React Native</text>
+    <text x="218" y="182">Expo</text>
+    <text x="100" y="222">JavaScript</text>
+    <text x="215" y="222">TypeScript</text>
+  </g>
+
+  <!-- Column 2 -->
+  <rect x="344" y="76" width="312" height="184" rx="14" fill="#0f172a" stroke="#1f3350"/>
+  <circle cx="366" cy="100" r="4" fill="#60a5fa"/>
+  <text x="380" y="105" text-anchor="start" fill="#7dd3fc" font-size="12" font-weight="700" letter-spacing="1.6">BACKEND &amp; CLOUD</text>
+  <g fill="#16233a" stroke="#2b4a75">
+    <rect x="360" y="122" width="84" height="30" rx="8"/>
+    <rect x="454" y="122" width="88" height="30" rx="8"/>
+    <rect x="552" y="122" width="64" height="30" rx="8"/>
+    <rect x="360" y="162" width="100" height="30" rx="8"/>
+    <rect x="470" y="162" width="94" height="30" rx="8"/>
+    <rect x="360" y="202" width="84" height="30" rx="8"/>
+    <rect x="454" y="202" width="60" height="30" rx="8"/>
+  </g>
+  <g fill="#dbeafe">
+    <text x="402" y="142">Node.js</text>
+    <text x="498" y="142">Express</text>
+    <text x="584" y="142">PHP</text>
+    <text x="410" y="182">Supabase</text>
+    <text x="517" y="182">Firebase</text>
+    <text x="402" y="222">Python</text>
+    <text x="484" y="222">SQL</text>
+  </g>
+
+  <!-- Column 3 -->
+  <rect x="656" y="76" width="312" height="184" rx="14" fill="#0f172a" stroke="#1f3350"/>
+  <circle cx="678" cy="100" r="4" fill="#818cf8"/>
+  <text x="692" y="105" text-anchor="start" fill="#7dd3fc" font-size="12" font-weight="700" letter-spacing="1.6">INFRASTRUCTURE &amp; DATA</text>
+  <g fill="#16233a" stroke="#2b4a75">
+    <rect x="672" y="122" width="82" height="30" rx="8"/>
+    <rect x="764" y="122" width="72" height="30" rx="8"/>
+    <rect x="846" y="122" width="74" height="30" rx="8"/>
+    <rect x="672" y="162" width="100" height="30" rx="8"/>
+    <rect x="782" y="162" width="94" height="30" rx="8"/>
+    <rect x="672" y="202" width="104" height="30" rx="8"/>
+    <rect x="786" y="202" width="60" height="30" rx="8"/>
+  </g>
+  <g fill="#dbeafe">
+    <text x="713" y="142">Docker</text>
+    <text x="800" y="142">MQTT</text>
+    <text x="883" y="142">Linux</text>
+    <text x="722" y="182">InfluxDB</text>
+    <text x="829" y="182">Grafana</text>
+    <text x="724" y="222">WireGuard</text>
+    <text x="816" y="222">Git</text>
+  </g>
 </g>
 </svg>

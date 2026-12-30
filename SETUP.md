@@ -90,6 +90,7 @@ Option B — set each description and topic list manually in **Repository → Ab
 - **Action badges:** add LinkedIn, email, or portfolio badges alongside the existing repository/follow badges once those links exist.
 - **External services:** the README only depends on Shields.io (`img.shields.io`) for the badges and GitHub's image proxy for local SVG assets — no third-party stats cards.
 - **SVG assets:** keep SVGs self-contained (no external fonts, images, or scripts) so GitHub's image proxy can serve them. The banner and about card use lightweight SVG/SMIL animation; some clients may show them statically.
+- **Typography:** all SVGs share one type system — a sans stack (`Inter` → SF Pro / Segoe UI / Roboto / Ubuntu / Cantarell / Noto Sans / Arial) for names, titles and body copy, and a monospace stack (`JetBrains Mono` → Fira Code / SF Mono / Consolas / Menlo) for category eyebrows, labels, code and footer metadata. These are system fonts on purpose: GitHub's SVG image proxy blocks external font requests, so avoid Google Fonts `@import` or `<link>` tags. Keep the existing sizes and weights when editing copy, and leave a little horizontal room because fallback fonts render slightly wider than Inter.
 
 ## 5. Preview locally
 

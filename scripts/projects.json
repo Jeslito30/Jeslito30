@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "project-d",
+    "name": "Project D",
+    "label": "PUBLIC PROJECT · PYTHON",
+    "mobileLabel": "PYTHON",
+    "description": "Two-city IoT monitoring with MQTT, WireGuard, InfluxDB and Grafana.",
+    "mobileDescription": "Two-city IoT monitoring with MQTT and Grafana.",
+    "url": "https://github.com/Jeslito30/coil-projectD"
+  },
+  {
+    "slug": "schedify",
+    "name": "Schedify",
+    "label": "PUBLIC PROJECT · JAVASCRIPT",
+    "mobileLabel": "JAVASCRIPT",
+    "description": "AI-assisted scheduling and reminders with offline-first SQLite storage.",
+    "mobileDescription": "AI-assisted scheduling and reminders.",
+    "url": "https://github.com/Jeslito30/schedify"
+  },
+  {
+    "slug": "media-streaming",
+    "name": "Media Streaming Suite",
+    "label": "PUBLIC PROJECT · TYPESCRIPT",
+    "mobileLabel": "TYPESCRIPT",
+    "description": "Modular React and TypeScript player built with structural design patterns.",
+    "mobileDescription": "React + TypeScript media player.",
+    "url": "https://github.com/Jeslito30/mediaStreamingSuite",
+    "mobileName": "Media Suite"
+  },
+  {
+    "slug": "vouchedu",
+    "name": "VouchEDU",
+    "label": "PRIVATE PROTOTYPE · FLUTTER",
+    "mobileLabel": "FLUTTER",
+    "description": "Offline-friendly attendance, payments, and student activity records.",
+    "mobileDescription": "Offline-first student records platform.",
+    "url": null
+  },
+  {
+    "slug": "zentra",
+    "name": "Zentra",
+    "label": "PRIVATE PROTOTYPE · FLUTTER",
+    "mobileLabel": "FLUTTER",
+    "description": "School forms, behavioral records, and early intervention indicators.",
+    "mobileDescription": "School forms and early intervention.",
+    "url": null
+  },
+  {
+    "slug": "more-projects",
+    "name": "More Projects",
+    "label": "MORE ON GITHUB",
+    "mobileLabel": "GITHUB",
+    "description": "Expo apps, Express APIs, and PHP systems on GitHub.",
+    "mobileDescription": "Expo apps, Express APIs, PHP systems.",
+    "url": "https://github.com/Jeslito30?tab=repositories",
+    "mobileName": "More Repos"
+  }
+]

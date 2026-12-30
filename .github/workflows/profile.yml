@@ -1,0 +1,64 @@
+name: Profile
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "assets/header*.svg"
+      - "assets/about*.svg"
+      - "assets/footer*.svg"
+      - "README.md"
+      - ".github/workflows/profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # Skip runs triggered by the bot's own "Refresh profile assets" commit.
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Activity card (assets/stats.svg)
+        run: node scripts/stats.mjs assets/stats.svg
+        env:
+          # Optional fine-grained PAT via the PROFILE_TOKEN secret; falls back to the built-in token.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Project tiles (assets/projects/*.svg)
+        run: node scripts/tiles.mjs assets/projects README.md
+
+      - name: Contribution snake (assets/snake.svg)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?color_snake=#0A0A0A&color_dots=#EBEBEB,#BDBDBD,#8A8A8A,#4D4D4D,#0A0A0A
+
+      - name: Commit refreshed assets
+        run: |
+          if git diff --quiet -- assets README.md; then
+            echo "Assets unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md
+          git commit -m "Refresh profile assets"
+          git pull --rebase origin main
+          git push

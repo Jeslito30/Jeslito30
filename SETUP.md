@@ -2,7 +2,7 @@
 
 This repository is the special **profile repository** whose `README.md` appears at the top of [github.com/Jeslito30](https://github.com/Jeslito30).
 
-The profile uses a light **blueprint** design system: white cards with a faint grid, thin borders, corner crop marks, black ink, an embedded [Sora](https://fonts.google.com/specimen/Sora) typeface, and small CSS/SVG animations. Every visual has a desktop and a phone version, switched with `<picture media="(max-width: 600px)">`.
+The profile uses a light **blueprint** design system: white cards with a faint grid, thin borders, corner crop marks, slate ink with an electric-blue accent, an embedded [Sora](https://fonts.google.com/specimen/Sora) typeface, and small CSS/SVG animations. Every visual has a desktop and a phone version, switched with `<picture media="(max-width: 600px)">`.
 
 ## 1. Repository layout
 
@@ -69,11 +69,11 @@ node scripts/stats.mjs assets/stats.svg   # also writes assets/stats-m.svg
 
 ### Contribution snake — `assets/snake.svg`
 
-Generated in the **Profile** workflow with [`Platane/snk`](https://github.com/Platane/snk) using the monochrome palette:
+Generated in the **Profile** workflow with [`Platane/snk`](https://github.com/Platane/snk) using the slate-to-blue palette:
 
 ```yaml
 outputs: |
-  assets/snake.svg?color_snake=#0A0A0A&color_dots=#EBEBEB,#BDBDBD,#8A8A8A,#4D4D4D,#0A0A0A
+  assets/snake.svg?color_snake=#0F172A&color_dots=#E2E8F0,#BFDBFE,#93C5FD,#60A5FA,#2563EB
 ```
 
 To regenerate it locally (needs a GitHub token):
@@ -82,7 +82,7 @@ To regenerate it locally (needs a GitHub token):
 npx --yes generate-snake-animation \
   --github_user=Jeslito30 \
   --github_token="$GITHUB_TOKEN" \
-  --output="assets/snake.svg?color_snake=#0A0A0A&color_dots=#EBEBEB,#BDBDBD,#8A8A8A,#4D4D4D,#0A0A0A"
+  --output="assets/snake.svg?color_snake=#0F172A&color_dots=#E2E8F0,#BFDBFE,#93C5FD,#60A5FA,#2563EB"
 ```
 
 ### Profile workflow — `.github/workflows/profile.yml`
@@ -95,7 +95,7 @@ Runs on every push to `main`, every 6 hours, and on demand (**Actions → Profil
 ## 4. Customize the README
 
 - **Copy / content:** `assets/header.svg`, `assets/about.svg` and `assets/footer.svg` (plus the `-m` phone variants) are hand-built SVGs with their text in plain `<text>` elements. Edit the copy, positions and sizes directly. Keep the embedded `<style>` block and `font-family` intact so Sora keeps rendering.
-- **Colors:** palette is `#0A0A0A` ink, `#262626` body, `#525252` secondary, `#8A8A8A` faint, `#D4D4D4` borders, `#EBEBEB`/`#F5F5F5` fills on `#FFFFFF`. Change consistently across assets and `scripts/lib/sora.mjs` / `scripts/stats.mjs` / `scripts/tiles.mjs`.
+- **Colors ("Electric Blueprint"):** `#0F172A` ink, `#334155` body, `#475569` secondary, `#64748B` faint, `#CBD5E1` borders, `#E2E8F0` / `#F1F5F9` fills on `#FFFFFF`, grid `#E9EEF6` / `#DCE4EF`, accent `#2563EB` with cyan `#38BDF8` (top-bar gradient, live pulse). Accent is used only on signal elements (section squares, `//` eyebrow, caret, prompt, LIVE, ✓/→ markers, PROGRESS meter, activity bars/units, tile labels/arrows, snake). Change consistently across assets (re-generate tiles/stats, rebuild static SVGs), `scripts/lib/sora.mjs`, `scripts/stats.mjs` and the snake colors in `.github/workflows/profile.yml`.
 - **Responsive images:** desktop uses relative paths (`assets/header.svg`), which GitHub rewrites to its image proxy. Phone `<source srcset>` entries use absolute `https://raw.githubusercontent.com/Jeslito30/Jeslito30/main/assets/...-m.svg` URLs (GitHub does not rewrite relative `srcset` values).
 - **Animation:** header typing lines, caret, scan beam and STATUS log lines are CSS keyframes in `assets/header.svg`; the footer's PROGRESS meter is CSS keyframes in `assets/footer.svg`; the activity chart and tiles use a small slide-in/`grow`. All respect `prefers-reduced-motion: reduce`.
 - **Tech stack:** edit the Shields.io badge rows in the middle block of `README.md` (`style=for-the-badge`, Simple Icons slugs in `logo=<slug>`). Blank lines separate badge rows.

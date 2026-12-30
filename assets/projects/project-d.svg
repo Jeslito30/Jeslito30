@@ -9,22 +9,22 @@ text { font-family: 'Sora', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helv
 </style>
   <defs>
     <clipPath id="card"><rect width="320" height="148" rx="6"/></clipPath>
-    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#F0F0F0"/></pattern>
-    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="#E5E5E5"/></pattern>
+    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E9EEF6"/></pattern>
+    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="#DCE4EF"/></pattern>
   </defs>
   <g clip-path="url(#card)">
     <rect width="320" height="148" fill="#FFFFFF"/>
     <rect width="320" height="148" fill="url(#major)" opacity=".7"/>
   </g>
-  <rect x=".5" y=".5" width="319" height="147" rx="5.5" fill="none" stroke="#D4D4D4"/>
-  <g fill="none" stroke="#0A0A0A" stroke-width="1.6"><path d="M14 26 V14 H26"/><path d="M306 26 V14 H294"/><path d="M14 122 V134 H26"/><path d="M306 122 V134 H294"/></g>
+  <rect x=".5" y=".5" width="319" height="147" rx="5.5" fill="none" stroke="#CBD5E1"/>
+  <g fill="none" stroke="#0F172A" stroke-width="1.6"><path d="M14 26 V14 H26"/><path d="M306 26 V14 H294"/><path d="M14 122 V134 H26"/><path d="M306 122 V134 H294"/></g>
   <g class="in">
-    <text x="28" y="40" font-size="10" font-weight="700" letter-spacing="1.8" fill="#8A8A8A">PUBLIC PROJECT · PYTHON</text>
-    <text x="28" y="74" font-size="25.0" font-weight="800" letter-spacing="-.5" fill="#0A0A0A">Project D</text>
-    <text x="28" y="98" font-size="13" font-weight="300" fill="#262626">Two-city IoT monitoring with MQTT,</text>
-    <text x="28" y="115" font-size="13" font-weight="300" fill="#262626">WireGuard, InfluxDB and Grafana.</text>
+    <text x="28" y="40" font-size="10" font-weight="700" letter-spacing="1.8" fill="#2563EB">PUBLIC PROJECT · PYTHON</text>
+    <text x="28" y="74" font-size="25.0" font-weight="800" letter-spacing="-.5" fill="#0F172A">Project D</text>
+    <text x="28" y="98" font-size="13" font-weight="300" fill="#334155">Two-city IoT monitoring with MQTT,</text>
+    <text x="28" y="115" font-size="13" font-weight="300" fill="#334155">WireGuard, InfluxDB and Grafana.</text>
   </g>
-  <g class="in" style="animation-delay:.2s" fill="none" stroke="#0A0A0A" stroke-width="2.2" stroke-linecap="square">
+  <g class="in" style="animation-delay:.2s" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linecap="square">
     <path d="M276 34 H290 V48 M290 34 L272 52"/>
   </g>
 </svg>

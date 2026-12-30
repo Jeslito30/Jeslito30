@@ -20,43 +20,43 @@ text { font-family: 'Sora', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helv
   </style>
   <defs>
     <clipPath id="card"><rect width="1000" height="653" rx="6"/></clipPath>
-    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#F0F0F0" stroke-width="1"/></pattern>
-    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="#E5E5E5" stroke-width="1"/></pattern>
+    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E9EEF6" stroke-width="1"/></pattern>
+    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="#DCE4EF" stroke-width="1"/></pattern>
   </defs>
   <g clip-path="url(#card)">
     <rect width="1000" height="653" fill="#FFFFFF"/>
     <rect width="1000" height="653" fill="url(#major)"/>
   </g>
-  <rect x=".5" y=".5" width="999" height="652" rx="5.5" fill="none" stroke="#D4D4D4"/>
-  <g fill="none" stroke="#0A0A0A" stroke-width="1.6"><path d="M14 26 V14 H26"/><path d="M986 26 V14 H974"/><path d="M14 627 V639 H26"/><path d="M986 627 V639 H974"/></g>
+  <rect x=".5" y=".5" width="999" height="652" rx="5.5" fill="none" stroke="#CBD5E1"/>
+  <g fill="none" stroke="#0F172A" stroke-width="1.6"><path d="M14 26 V14 H26"/><path d="M986 26 V14 H974"/><path d="M14 627 V639 H26"/><path d="M986 627 V639 H974"/></g>
 
-<g class="in" style="animation-delay:0.00s"><rect x="40" y="35" width="10" height="10" fill="#0A0A0A"/><text x="60" y="45" font-size="13" font-weight="800" letter-spacing="2.4" fill="#0A0A0A">ABOUT</text></g>
-  <text class="in" style="animation-delay:0.10s" x="40" y="90" font-size="17" font-weight="300" fill="#262626">Information Technology student at <tspan font-weight="600" fill="#0A0A0A">Davao Oriental State University</tspan> and developer from Davao Oriental,</text>
-  <text class="in" style="animation-delay:0.16s" x="40" y="119" font-size="17" font-weight="300" fill="#262626">Philippines. I turn real-world needs into practical software — full-stack web apps, mobile apps, IoT systems,</text>
-  <text class="in" style="animation-delay:0.22s" x="40" y="148" font-size="17" font-weight="300" fill="#262626">and a growing interest in security and systems. Right now: building, learning, and shipping.</text>
-  <line class="rule" style="animation-delay:.3s" x1="40" y1="187" x2="960" y2="187" stroke="#D4D4D4"/>
-  <g class="in" style="animation-delay:0.35s"><rect x="40" y="215" width="10" height="10" fill="#0A0A0A"/><text x="60" y="225" font-size="13" font-weight="800" letter-spacing="2.4" fill="#0A0A0A">WHAT I WORK WITH<tspan fill="#8A8A8A" font-weight="600"> — FOCUS AREAS</tspan></text></g>
-  <g class="in" style="animation-delay:0.45s"><line x1="40" y1="247" x2="960" y2="247" stroke="#E5E5E5"/><text x="40" y="275" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0A0A0A">FULL-STACK DEVELOPMENT</text>
-<text x="307" y="275" font-size="15" font-weight="300" fill="#262626">React, TypeScript, Node.js, Express, PHP, MySQL, Supabase, Firebase — web apps, APIs,</text>
-<text x="307" y="299" font-size="15" font-weight="300" fill="#262626">and dashboards that turn real needs into practical software.</text>
+<g class="in" style="animation-delay:0.00s"><rect x="40" y="35" width="10" height="10" fill="#2563EB"/><text x="60" y="45" font-size="13" font-weight="800" letter-spacing="2.4" fill="#0F172A">ABOUT</text></g>
+  <text class="in" style="animation-delay:0.10s" x="40" y="90" font-size="17" font-weight="300" fill="#334155">Information Technology student at <tspan font-weight="600" fill="#0F172A">Davao Oriental State University</tspan> and developer from Davao Oriental,</text>
+  <text class="in" style="animation-delay:0.16s" x="40" y="119" font-size="17" font-weight="300" fill="#334155">Philippines. I turn real-world needs into practical software — full-stack web apps, mobile apps, IoT systems,</text>
+  <text class="in" style="animation-delay:0.22s" x="40" y="148" font-size="17" font-weight="300" fill="#334155">and a growing interest in security and systems. Right now: building, learning, and shipping.</text>
+  <line class="rule" style="animation-delay:.3s" x1="40" y1="187" x2="960" y2="187" stroke="#CBD5E1"/>
+  <g class="in" style="animation-delay:0.35s"><rect x="40" y="215" width="10" height="10" fill="#2563EB"/><text x="60" y="225" font-size="13" font-weight="800" letter-spacing="2.4" fill="#0F172A">WHAT I WORK WITH<tspan fill="#64748B" font-weight="600"> — FOCUS AREAS</tspan></text></g>
+  <g class="in" style="animation-delay:0.45s"><line x1="40" y1="247" x2="960" y2="247" stroke="#DCE4EF"/><text x="40" y="275" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0F172A">FULL-STACK DEVELOPMENT</text>
+<text x="307" y="275" font-size="15" font-weight="300" fill="#334155">React, TypeScript, Node.js, Express, PHP, MySQL, Supabase, Firebase — web apps, APIs,</text>
+<text x="307" y="299" font-size="15" font-weight="300" fill="#334155">and dashboards that turn real needs into practical software.</text>
 </g>
-  <g class="in" style="animation-delay:0.53s"><line x1="40" y1="317" x2="960" y2="317" stroke="#E5E5E5"/><text x="40" y="345" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0A0A0A">MOBILE DEVELOPMENT</text>
-<text x="307" y="345" font-size="15" font-weight="300" fill="#262626">Flutter &amp; Dart and React Native &amp; Expo — cross-platform Android and iOS apps with</text>
-<text x="307" y="369" font-size="15" font-weight="300" fill="#262626">offline-first storage and clean, responsive interfaces.</text>
+  <g class="in" style="animation-delay:0.53s"><line x1="40" y1="317" x2="960" y2="317" stroke="#DCE4EF"/><text x="40" y="345" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0F172A">MOBILE DEVELOPMENT</text>
+<text x="307" y="345" font-size="15" font-weight="300" fill="#334155">Flutter &amp; Dart and React Native &amp; Expo — cross-platform Android and iOS apps with</text>
+<text x="307" y="369" font-size="15" font-weight="300" fill="#334155">offline-first storage and clean, responsive interfaces.</text>
 </g>
-  <g class="in" style="animation-delay:0.61s"><line x1="40" y1="387" x2="960" y2="387" stroke="#E5E5E5"/><text x="40" y="415" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0A0A0A">IOT &amp; INFRASTRUCTURE</text>
-<text x="307" y="415" font-size="15" font-weight="300" fill="#262626">MQTT, WireGuard, InfluxDB, Grafana, Docker, Linux — a two-city environmental</text>
-<text x="307" y="439" font-size="15" font-weight="300" fill="#262626">monitoring system, from sensor data to live dashboards.</text>
+  <g class="in" style="animation-delay:0.61s"><line x1="40" y1="387" x2="960" y2="387" stroke="#DCE4EF"/><text x="40" y="415" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0F172A">IOT &amp; INFRASTRUCTURE</text>
+<text x="307" y="415" font-size="15" font-weight="300" fill="#334155">MQTT, WireGuard, InfluxDB, Grafana, Docker, Linux — a two-city environmental</text>
+<text x="307" y="439" font-size="15" font-weight="300" fill="#334155">monitoring system, from sensor data to live dashboards.</text>
 </g>
-  <g class="in" style="animation-delay:0.69s"><line x1="40" y1="457" x2="960" y2="457" stroke="#E5E5E5"/><text x="40" y="485" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0A0A0A">SECURITY &amp; SYSTEMS</text>
-<text x="307" y="485" font-size="15" font-weight="300" fill="#262626">Networking, Linux, security, reverse engineering, binary exploitation — understanding</text>
-<text x="307" y="509" font-size="15" font-weight="300" fill="#262626">how systems work under the hood.</text>
+  <g class="in" style="animation-delay:0.69s"><line x1="40" y1="457" x2="960" y2="457" stroke="#DCE4EF"/><text x="40" y="485" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0F172A">SECURITY &amp; SYSTEMS</text>
+<text x="307" y="485" font-size="15" font-weight="300" fill="#334155">Networking, Linux, security, reverse engineering, binary exploitation — understanding</text>
+<text x="307" y="509" font-size="15" font-weight="300" fill="#334155">how systems work under the hood.</text>
 </g>
-  <g class="in" style="animation-delay:0.77s"><line x1="40" y1="527" x2="960" y2="527" stroke="#E5E5E5"/><text x="40" y="555" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0A0A0A">EDUCATION</text>
-<text x="307" y="555" font-size="15" font-weight="300" fill="#262626">BS Information Technology · Davao Oriental State University.</text>
+  <g class="in" style="animation-delay:0.77s"><line x1="40" y1="527" x2="960" y2="527" stroke="#DCE4EF"/><text x="40" y="555" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0F172A">EDUCATION</text>
+<text x="307" y="555" font-size="15" font-weight="300" fill="#334155">BS Information Technology · Davao Oriental State University.</text>
 </g>
-  <g class="in" style="animation-delay:0.85s"><line x1="40" y1="573" x2="960" y2="573" stroke="#E5E5E5"/><text x="40" y="601" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0A0A0A">CURRENTLY</text>
-<text x="307" y="601" font-size="15" font-weight="300" fill="#262626">Building, learning &amp; shipping — one project at a time. Open to collaborate.</text>
+  <g class="in" style="animation-delay:0.85s"><line x1="40" y1="573" x2="960" y2="573" stroke="#DCE4EF"/><text x="40" y="601" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#0F172A">CURRENTLY</text>
+<text x="307" y="601" font-size="15" font-weight="300" fill="#334155">Building, learning &amp; shipping — one project at a time. Open to collaborate.</text>
 </g>
-  <line x1="40" y1="619" x2="960" y2="619" stroke="#E5E5E5"/>
+  <line x1="40" y1="619" x2="960" y2="619" stroke="#DCE4EF"/>
 </svg>

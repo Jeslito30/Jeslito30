@@ -7,17 +7,17 @@ text { font-family: 'Sora', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helv
 @keyframes in { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
-  <rect x=".5" y=".5" width="119" height="149" rx="5.5" fill="#FFFFFF" stroke="#D4D4D4"/>
-  <g fill="none" stroke="#0A0A0A" stroke-width="1.4"><path d="M7 15 V7 H15"/><path d="M113 15 V7 H105"/><path d="M7 135 V143 H15"/><path d="M113 135 V143 H105"/></g>
+  <rect x=".5" y=".5" width="119" height="149" rx="5.5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <g fill="none" stroke="#0F172A" stroke-width="1.4"><path d="M7 15 V7 H15"/><path d="M113 15 V7 H105"/><path d="M7 135 V143 H15"/><path d="M113 135 V143 H105"/></g>
   <g class="in">
-    <text x="12" y="28" font-size="8" font-weight="700" letter-spacing="1.2" fill="#8A8A8A">PYTHON</text>
-    <text x="12" y="58" font-size="17.0" font-weight="800" letter-spacing="-.3" fill="#0A0A0A">Project D</text>
-    <text x="12" y="80" font-size="11" font-weight="300" fill="#262626">Two-city IoT</text>
-    <text x="12" y="94" font-size="11" font-weight="300" fill="#262626">monitoring with</text>
-    <text x="12" y="108" font-size="11" font-weight="300" fill="#262626">MQTT and</text>
-    <text x="12" y="122" font-size="11" font-weight="300" fill="#262626">Grafana.</text>
+    <text x="12" y="28" font-size="8" font-weight="700" letter-spacing="1.2" fill="#2563EB">PYTHON</text>
+    <text x="12" y="58" font-size="17.0" font-weight="800" letter-spacing="-.3" fill="#0F172A">Project D</text>
+    <text x="12" y="80" font-size="11" font-weight="300" fill="#334155">Two-city IoT</text>
+    <text x="12" y="94" font-size="11" font-weight="300" fill="#334155">monitoring with</text>
+    <text x="12" y="108" font-size="11" font-weight="300" fill="#334155">MQTT and</text>
+    <text x="12" y="122" font-size="11" font-weight="300" fill="#334155">Grafana.</text>
   </g>
-  <g class="in" style="animation-delay:.2s" fill="none" stroke="#0A0A0A" stroke-width="1.8" stroke-linecap="square">
+  <g class="in" style="animation-delay:.2s" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="square">
     <path d="M90 19 H102 V31 M102 19 L88 33"/>
   </g>
 </svg>

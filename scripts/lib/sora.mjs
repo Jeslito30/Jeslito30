@@ -22,13 +22,17 @@ export function width(text, size, weight = 400) {
 export const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-export const INK = "#0A0A0A";
-export const BODY = "#262626";
-export const TEXT2 = "#525252";
-export const FAINT = "#8A8A8A";
-export const BORDER = "#D4D4D4";
-export const SOFT = "#EBEBEB";
-export const LIGHT = "#F5F5F5";
+export const INK = "#0F172A";
+export const BODY = "#334155";
+export const TEXT2 = "#475569";
+export const FAINT = "#64748B";
+export const BORDER = "#CBD5E1";
+export const SOFT = "#E2E8F0";
+export const LIGHT = "#F1F5F9";
+export const ACCENT = "#2563EB";
+export const ACCENT2 = "#38BDF8";
+export const GRID_MINOR = "#E9EEF6";
+export const GRID_MAJOR = "#DCE4EF";
 export const FAMILY =
   "'Sora', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif";
 

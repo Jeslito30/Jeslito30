@@ -8,7 +8,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { INK, BODY, FAINT, BORDER, FAMILY, LOGIN, RAW, width, esc } from "./lib/sora.mjs";
+import { INK, BODY, BORDER, ACCENT, GRID_MINOR, GRID_MAJOR, FAMILY, RAW, width, esc } from "./lib/sora.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const START = "<!-- projects:start -->";
@@ -59,8 +59,8 @@ export function tile(p, fontB64) {
   ${STYLE(fontB64)}
   <defs>
     <clipPath id="card"><rect width="${W}" height="${H}" rx="6"/></clipPath>
-    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#F0F0F0"/></pattern>
-    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="#E5E5E5"/></pattern>
+    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="${GRID_MINOR}"/></pattern>
+    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="${GRID_MAJOR}"/></pattern>
   </defs>
   <g clip-path="url(#card)">
     <rect width="${W}" height="${H}" fill="#FFFFFF"/>
@@ -69,11 +69,11 @@ export function tile(p, fontB64) {
   <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="5.5" fill="none" stroke="${BORDER}"/>
   <g fill="none" stroke="${INK}" stroke-width="1.6">${crop}</g>
   <g class="in">
-    <text x="28" y="40" font-size="10" font-weight="700" letter-spacing="1.8" fill="${FAINT}">${esc(p.label)}</text>
+    <text x="28" y="40" font-size="10" font-weight="700" letter-spacing="1.8" fill="${ACCENT}">${esc(p.label)}</text>
     <text x="28" y="74" font-size="${nameSize.toFixed(1)}" font-weight="800" letter-spacing="-.5" fill="${INK}">${esc(name)}</text>
     ${desc.map((line, i) => `<text x="28" y="${98 + i * 17}" font-size="13" font-weight="300" fill="${BODY}">${esc(line)}</text>`).join("\n    ")}
   </g>
-  <g class="in" style="animation-delay:.2s" fill="none" stroke="${INK}" stroke-width="2.2" stroke-linecap="square">
+  <g class="in" style="animation-delay:.2s" fill="none" stroke="${ACCENT}" stroke-width="2.2" stroke-linecap="square">
     <path d="M276 34 H290 V48 M290 34 L272 52"/>
   </g>
 </svg>
@@ -98,11 +98,11 @@ export function tileMobile(p, fontB64) {
   <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="5.5" fill="#FFFFFF" stroke="${BORDER}"/>
   <g fill="none" stroke="${INK}" stroke-width="1.4">${crop}</g>
   <g class="in">
-    <text x="12" y="28" font-size="8" font-weight="700" letter-spacing="1.2" fill="${FAINT}">${esc(label)}</text>
+    <text x="12" y="28" font-size="8" font-weight="700" letter-spacing="1.2" fill="${ACCENT}">${esc(label)}</text>
     <text x="12" y="58" font-size="${nameSize.toFixed(1)}" font-weight="800" letter-spacing="-.3" fill="${INK}">${esc(name)}</text>
     ${desc.map((line, i) => `<text x="12" y="${80 + i * 14}" font-size="11" font-weight="300" fill="${BODY}">${esc(line)}</text>`).join("\n    ")}
   </g>
-  <g class="in" style="animation-delay:.2s" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="square">
+  <g class="in" style="animation-delay:.2s" fill="none" stroke="${ACCENT}" stroke-width="1.8" stroke-linecap="square">
     <path d="M${W - 30} 19 H${W - 18} V31 M${W - 18} 19 L${W - 32} 33"/>
   </g>
 </svg>

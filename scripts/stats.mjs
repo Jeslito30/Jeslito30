@@ -12,11 +12,15 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const LOGIN = process.env.PROFILE_USER || "Jeslito30";
 
-const INK = "#0A0A0A";
-const TEXT2 = "#525252";
-const FAINT = "#8A8A8A";
-const BORDER = "#D4D4D4";
-const SOFT = "#EBEBEB";
+const INK = "#0F172A";
+const TEXT2 = "#475569";
+const FAINT = "#64748B";
+const BORDER = "#CBD5E1";
+const SOFT = "#E2E8F0";
+const ACCENT = "#2563EB";
+const ACCENT2 = "#38BDF8";
+const GRID_MINOR = "#E9EEF6";
+const GRID_MAJOR = "#DCE4EF";
 const SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif";
 
 const CALENDAR = "contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }";
@@ -175,8 +179,8 @@ text { font-family: 'Sora', ${SANS}; }
   </style>
   <defs>
     <clipPath id="card"><rect width="${W}" height="${H}" rx="6"/></clipPath>
-    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#F0F0F0"/></pattern>
-    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="#E5E5E5"/></pattern>
+    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="${GRID_MINOR}"/></pattern>
+    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="${GRID_MAJOR}"/></pattern>
   </defs>
   <g clip-path="url(#card)">
     <rect width="${W}" height="${H}" fill="#FFFFFF"/>
@@ -217,7 +221,7 @@ export function render(data, now = new Date(), fontB64) {
     <g class="in" style="animation-delay:${0.1 + i * 0.08}s">
       ${i ? `<line x1="${40 + i * col - 20}" y1="88" x2="${40 + i * col - 20}" y2="152" stroke="${BORDER}"/>` : ""}
       <text x="${40 + i * col}" y="104" font-size="11" font-weight="700" letter-spacing="1.6" fill="${FAINT}">${label}</text>
-      <text x="${40 + i * col}" y="146" font-size="38" font-weight="800" letter-spacing="-1" fill="${INK}">${num}<tspan font-size="13" font-weight="700" letter-spacing="1" fill="${INK}">${unit}</tspan></text>
+      <text x="${40 + i * col}" y="146" font-size="38" font-weight="800" letter-spacing="-1" fill="${INK}">${num}<tspan font-size="13" font-weight="700" letter-spacing="1" fill="${ACCENT}">${unit}</tspan></text>
     </g>`).join("");
 
   // Weekly totals for the last 52 weeks.
@@ -231,7 +235,7 @@ export function render(data, now = new Date(), fontB64) {
   weeks.forEach((w, i) => {
     const x = left + i * slot + (slot - bw) / 2;
     const h = w.total ? Math.max(4, (w.total / max) * tall) : 2;
-    const fill = !w.total ? SOFT : i === peak ? INK : INK;
+    const fill = !w.total ? SOFT : i === peak ? INK : ACCENT;
     bars.push(`<rect class="grow" style="animation-delay:${(0.3 + i * 0.018).toFixed(3)}s" x="${x.toFixed(1)}" y="${(base - h).toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" fill="${fill}"/>`);
     const month = w.start.slice(5, 7);
     if (month !== lastMonth && i > 0 && i < weeks.length - 2) labels.push(`<text x="${(x + bw / 2).toFixed(1)}" y="${base + 20}" font-size="10.5" font-weight="600" letter-spacing="1" fill="${FAINT}" text-anchor="middle">${MONTHS[+month - 1].toUpperCase()}</text>`);
@@ -247,10 +251,10 @@ export function render(data, now = new Date(), fontB64) {
   const updated = now.toISOString().slice(0, 10);
   const summary = `GitHub activity: ${fmt(data.pastYear.total)} contributions in the past year, ${fmt(allTime)} all time, current streak ${current} days, longest streak ${longest.length} days.`;
 
-  return card(W, H, 14, 12, summary, fontB64, `  <rect x="40" y="35" width="10" height="10" fill="${INK}"/>
+  return card(W, H, 14, 12, summary, fontB64, `  <rect x="40" y="35" width="10" height="10" fill="${ACCENT}"/>
   <text x="60" y="45" font-size="13" font-weight="800" letter-spacing="2.4" fill="${INK}">ACTIVITY</text>
-  <circle class="live" cx="${960 - 5}" cy="40.5" r="3.5" fill="${INK}"/>
-  <circle cx="${960 - 5}" cy="40.5" r="3.5" fill="${INK}"/>
+  <circle class="live" cx="${960 - 5}" cy="40.5" r="3.5" fill="${ACCENT2}"/>
+  <circle cx="${960 - 5}" cy="40.5" r="3.5" fill="${ACCENT}"/>
   <text x="${960 - 16}" y="45" font-size="11" font-weight="600" letter-spacing="1.2" fill="${FAINT}" text-anchor="end">UPDATED ${updated}</text>
   <line x1="40" y1="64" x2="960" y2="64" stroke="${BORDER}"/>
   ${metricSvg}
@@ -280,7 +284,7 @@ export function renderMobile(data, now = new Date(), fontB64) {
     return `
     <g class="in" style="animation-delay:${0.1 + i * 0.08}s">
       <text x="${x}" y="${y + 18}" font-size="10" font-weight="700" letter-spacing="1.4" fill="${FAINT}">${label}</text>
-      <text x="${x}" y="${y + 56}" font-size="34" font-weight="800" letter-spacing="-1" fill="${INK}">${num}<tspan font-size="12" font-weight="700" letter-spacing="1" fill="${INK}">${unit}</tspan></text>
+      <text x="${x}" y="${y + 56}" font-size="34" font-weight="800" letter-spacing="-1" fill="${INK}">${num}<tspan font-size="12" font-weight="700" letter-spacing="1" fill="${ACCENT}">${unit}</tspan></text>
       ${sub ? `<text x="${x}" y="${y + 74}" font-size="10" font-weight="600" letter-spacing="1" fill="${FAINT}">${sub}</text>` : ""}
     </g>`;
   }).join("");
@@ -293,7 +297,7 @@ export function renderMobile(data, now = new Date(), fontB64) {
   weeks.forEach((w, i) => {
     const x = left + i * slot + (slot - bw) / 2;
     const h = w.total ? Math.max(4, (w.total / max) * tall) : 2;
-    const fill = !w.total ? SOFT : INK;
+    const fill = !w.total ? SOFT : i === peak ? INK : ACCENT;
     bars.push(`<rect class="grow" style="animation-delay:${(0.3 + i * 0.03).toFixed(2)}s" x="${x.toFixed(1)}" y="${(base - h).toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" fill="${fill}"/>`);
     const month = w.start.slice(5, 7);
     if (month !== lastMonth && i > 0 && i < weeks.length - 1) labels.push(`<text x="${(x + bw / 2).toFixed(1)}" y="${base + 18}" font-size="9.5" font-weight="600" letter-spacing="1" fill="${FAINT}" text-anchor="middle">${MONTHS[+month - 1].toUpperCase()}</text>`);
@@ -308,10 +312,10 @@ export function renderMobile(data, now = new Date(), fontB64) {
   const summary = `GitHub activity: ${fmt(data.pastYear.total)} contributions in the past year, ${fmt(allTime)} all time, current streak ${current} days, longest streak ${longest.length} days.`;
   const H = base + 46;
 
-  return card(W, H, 12, 10, summary, fontB64, `  <rect x="${P}" y="30" width="10" height="10" fill="${INK}"/>
+  return card(W, H, 12, 10, summary, fontB64, `  <rect x="${P}" y="30" width="10" height="10" fill="${ACCENT}"/>
   <text x="${P + 20}" y="40" font-size="12.5" font-weight="800" letter-spacing="2.4" fill="${INK}">ACTIVITY</text>
-  <circle class="live" cx="${W - P - 4}" cy="35.5" r="3.5" fill="${INK}"/>
-  <circle cx="${W - P - 4}" cy="35.5" r="3.5" fill="${INK}"/>
+  <circle class="live" cx="${W - P - 4}" cy="35.5" r="3.5" fill="${ACCENT2}"/>
+  <circle cx="${W - P - 4}" cy="35.5" r="3.5" fill="${ACCENT}"/>
   <text x="${W - P - 14}" y="40" font-size="10" font-weight="600" letter-spacing="1" fill="${FAINT}" text-anchor="end">UPDATED ${updated}</text>
   <line x1="${P}" y1="58" x2="${W - P}" y2="58" stroke="${BORDER}"/>
   <line x1="200" y1="76" x2="200" y2="138" stroke="${BORDER}"/>

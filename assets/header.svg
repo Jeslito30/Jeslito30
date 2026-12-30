@@ -31,87 +31,88 @@ text { font-family: 'Sora', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helv
   </style>
   <defs>
     <clipPath id="card"><rect width="1000" height="350" rx="6"/></clipPath>
-    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#F0F0F0" stroke-width="1"/></pattern>
-    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="#E5E5E5" stroke-width="1"/></pattern>
-    <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#0A0A0A" stop-opacity="0"/><stop offset="1" stop-color="#0A0A0A" stop-opacity=".05"/></linearGradient>
+    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E9EEF6" stroke-width="1"/></pattern>
+    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#minor)"/><path d="M120 0H0V120" fill="none" stroke="#DCE4EF" stroke-width="1"/></pattern>
+    <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#2563EB" stop-opacity="0"/><stop offset="1" stop-color="#2563EB" stop-opacity=".07"/></linearGradient>
+    <linearGradient id="topbar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
   </defs>
   <g clip-path="url(#card)">
     <rect width="1000" height="350" fill="#FFFFFF"/>
     <rect width="1000" height="350" fill="url(#major)"/>
-    <g class="scan"><rect x="0" y="0" width="80" height="350" fill="url(#beam)"/><rect x="79" y="0" width="1.5" height="350" fill="#0A0A0A" fill-opacity=".18"/></g>
-    <rect width="1000" height="4" fill="#0A0A0A"/>
+    <g class="scan"><rect x="0" y="0" width="80" height="350" fill="url(#beam)"/><rect x="79" y="0" width="1.5" height="350" fill="#2563EB" fill-opacity=".28"/></g>
+    <rect width="1000" height="4" fill="url(#topbar)"/>
   </g>
-  <rect x=".5" y=".5" width="999" height="349" rx="5.5" fill="none" stroke="#D4D4D4"/>
-  <g fill="none" stroke="#0A0A0A" stroke-width="1.6"><path d="M14 26 V14 H26"/><path d="M986 26 V14 H974"/><path d="M14 324 V336 H26"/><path d="M986 324 V336 H974"/></g>
+  <rect x=".5" y=".5" width="999" height="349" rx="5.5" fill="none" stroke="#CBD5E1"/>
+  <g fill="none" stroke="#0F172A" stroke-width="1.6"><path d="M14 26 V14 H26"/><path d="M986 26 V14 H974"/><path d="M14 324 V336 H26"/><path d="M986 324 V336 H974"/></g>
 
   <g class="in" style="animation-delay:.05s">
-    <text class="mono" x="56" y="64" font-size="12.5" font-weight="600" letter-spacing="2.6" fill="#0A0A0A">// FULL-STACK &amp; MOBILE DEVELOPER</text>
+    <text class="mono" x="56" y="64" font-size="12.5" font-weight="600" letter-spacing="2.6" fill="#2563EB">// FULL-STACK &amp; MOBILE DEVELOPER</text>
   </g>
   <g>
-  <text class="letter" style="animation-delay:0.30s" x="52.0" y="142" font-size="66" font-weight="800" fill="#0A0A0A">J</text>
-  <text class="letter" style="animation-delay:0.41s" x="94.5" y="142" font-size="66" font-weight="800" fill="#0A0A0A">E</text>
-  <text class="letter" style="animation-delay:0.52s" x="133.6" y="142" font-size="66" font-weight="800" fill="#0A0A0A">S</text>
-  <text class="letter" style="animation-delay:0.63s" x="177.1" y="142" font-size="66" font-weight="800" fill="#0A0A0A">L</text>
-  <text class="letter" style="animation-delay:0.74s" x="214.2" y="142" font-size="66" font-weight="800" fill="#0A0A0A">I</text>
-  <text class="letter" style="animation-delay:0.85s" x="236.5" y="142" font-size="66" font-weight="800" fill="#0A0A0A">T</text>
-  <text class="letter" style="animation-delay:0.96s" x="277.8" y="142" font-size="66" font-weight="800" fill="#0A0A0A">O</text>
-  <text class="letter" style="animation-delay:1.18s" x="348.3" y="142" font-size="66" font-weight="800" fill="#0A0A0A">G</text>
-  <text class="letter" style="animation-delay:1.29s" x="403.3" y="142" font-size="66" font-weight="800" fill="#0A0A0A">.</text>
-  <g class="namecur" transform="translate(367.0 0)"><rect class="caret" x="60" y="95" width="20" height="47" fill="#0A0A0A"/></g>
+  <text class="letter" style="animation-delay:0.30s" x="52.0" y="142" font-size="66" font-weight="800" fill="#0F172A">J</text>
+  <text class="letter" style="animation-delay:0.41s" x="94.5" y="142" font-size="66" font-weight="800" fill="#0F172A">E</text>
+  <text class="letter" style="animation-delay:0.52s" x="133.6" y="142" font-size="66" font-weight="800" fill="#0F172A">S</text>
+  <text class="letter" style="animation-delay:0.63s" x="177.1" y="142" font-size="66" font-weight="800" fill="#0F172A">L</text>
+  <text class="letter" style="animation-delay:0.74s" x="214.2" y="142" font-size="66" font-weight="800" fill="#0F172A">I</text>
+  <text class="letter" style="animation-delay:0.85s" x="236.5" y="142" font-size="66" font-weight="800" fill="#0F172A">T</text>
+  <text class="letter" style="animation-delay:0.96s" x="277.8" y="142" font-size="66" font-weight="800" fill="#0F172A">O</text>
+  <text class="letter" style="animation-delay:1.18s" x="348.3" y="142" font-size="66" font-weight="800" fill="#0F172A">G</text>
+  <text class="letter" style="animation-delay:1.29s" x="403.3" y="142" font-size="66" font-weight="800" fill="#0F172A">.</text>
+  <g class="namecur" transform="translate(367.0 0)"><rect class="caret" x="60" y="95" width="20" height="47" fill="#2563EB"/></g>
   </g>
   <g class="in" style="animation-delay:.90s">
-    <text x="56" y="192" font-size="11" font-weight="700" letter-spacing="1.6" fill="#8A8A8A">ROLE</text>
-    <text x="140" y="192" font-size="15" font-weight="300" fill="#262626">Software Developer</text>
+    <text x="56" y="192" font-size="11" font-weight="700" letter-spacing="1.6" fill="#64748B">ROLE</text>
+    <text x="140" y="192" font-size="15" font-weight="300" fill="#334155">Software Developer</text>
   </g>
   <g class="in" style="animation-delay:1.00s">
-    <text x="56" y="218" font-size="11" font-weight="700" letter-spacing="1.6" fill="#8A8A8A">BUILDS</text>
-    <text x="140" y="218" font-size="15" font-weight="300" fill="#262626">Full-Stack  /  Mobile  /  IoT</text>
+    <text x="56" y="218" font-size="11" font-weight="700" letter-spacing="1.6" fill="#64748B">BUILDS</text>
+    <text x="140" y="218" font-size="15" font-weight="300" fill="#334155">Full-Stack  /  Mobile  /  IoT</text>
   </g>
   <g class="in" style="animation-delay:1.10s">
-    <text x="56" y="244" font-size="11" font-weight="700" letter-spacing="1.6" fill="#8A8A8A">BASE</text>
-    <text x="140" y="244" font-size="15" font-weight="300" fill="#262626">Davao Oriental, Philippines  ·  UTC+8</text>
+    <text x="56" y="244" font-size="11" font-weight="700" letter-spacing="1.6" fill="#64748B">BASE</text>
+    <text x="140" y="244" font-size="15" font-weight="300" fill="#334155">Davao Oriental, Philippines  ·  UTC+8</text>
   </g>
   <g class="in" style="animation-delay:1.20s">
-    <text x="56" y="270" font-size="11" font-weight="700" letter-spacing="1.6" fill="#8A8A8A">STUDYING</text>
-    <text x="140" y="270" font-size="15" font-weight="300" fill="#262626">BS Information Technology · Davao Oriental State University</text>
+    <text x="56" y="270" font-size="11" font-weight="700" letter-spacing="1.6" fill="#64748B">STUDYING</text>
+    <text x="140" y="270" font-size="15" font-weight="300" fill="#334155">BS Information Technology · Davao Oriental State University</text>
   </g>
   <g class="in" style="animation-delay:.7s">
-    <rect x="56" y="292" width="520" height="36" rx="4" fill="#F5F5F5" stroke="#D4D4D4"/>
-    <text class="mono" x="72" y="316" font-size="13" font-weight="700" fill="#0A0A0A">&gt;</text>
+    <rect x="56" y="292" width="520" height="36" rx="4" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text class="mono" x="72" y="316" font-size="13" font-weight="700" fill="#2563EB">&gt;</text>
     <clipPath id="field"><rect x="56" y="292" width="520" height="36" rx="4"/></clipPath>
     <g clip-path="url(#field)">
       <g class="ln l0">
-        <text class="mono" x="98" y="316" font-size="14" fill="#0A0A0A" textLength="403.2" lengthAdjust="spacing">I turn real-world needs into practical software.</text>
-        <g class="cover t0"><rect x="98" y="300" width="417.2" height="22" fill="#F5F5F5"/><rect class="caret" x="99" y="303" width="8" height="16" fill="#0A0A0A"/></g>
+        <text class="mono" x="98" y="316" font-size="14" fill="#0F172A" textLength="403.2" lengthAdjust="spacing">I turn real-world needs into practical software.</text>
+        <g class="cover t0"><rect x="98" y="300" width="417.2" height="22" fill="#F1F5F9"/><rect class="caret" x="99" y="303" width="8" height="16" fill="#2563EB"/></g>
       </g>
       <g class="ln l1">
-        <text class="mono" x="98" y="316" font-size="14" fill="#0A0A0A" textLength="361.2" lengthAdjust="spacing">Flutter · React Native · Node.js · Supabase</text>
-        <g class="cover t1"><rect x="98" y="300" width="375.2" height="22" fill="#F5F5F5"/><rect class="caret" x="99" y="303" width="8" height="16" fill="#0A0A0A"/></g>
+        <text class="mono" x="98" y="316" font-size="14" fill="#0F172A" textLength="361.2" lengthAdjust="spacing">Flutter · React Native · Node.js · Supabase</text>
+        <g class="cover t1"><rect x="98" y="300" width="375.2" height="22" fill="#F1F5F9"/><rect class="caret" x="99" y="303" width="8" height="16" fill="#2563EB"/></g>
       </g>
       <g class="ln l2">
-        <text class="mono" x="98" y="316" font-size="14" fill="#0A0A0A" textLength="378.0" lengthAdjust="spacing">React · TypeScript · Express · MySQL · Docker</text>
-        <g class="cover t2"><rect x="98" y="300" width="392.0" height="22" fill="#F5F5F5"/><rect class="caret" x="99" y="303" width="8" height="16" fill="#0A0A0A"/></g>
+        <text class="mono" x="98" y="316" font-size="14" fill="#0F172A" textLength="378.0" lengthAdjust="spacing">React · TypeScript · Express · MySQL · Docker</text>
+        <g class="cover t2"><rect x="98" y="300" width="392.0" height="22" fill="#F1F5F9"/><rect class="caret" x="99" y="303" width="8" height="16" fill="#2563EB"/></g>
       </g>
       <g class="ln l3">
-        <text class="mono" x="98" y="316" font-size="14" fill="#0A0A0A" textLength="369.6" lengthAdjust="spacing">Open to collaborate — let's build something.</text>
-        <g class="cover t3"><rect x="98" y="300" width="383.6" height="22" fill="#F5F5F5"/><rect class="caret" x="99" y="303" width="8" height="16" fill="#0A0A0A"/></g>
+        <text class="mono" x="98" y="316" font-size="14" fill="#0F172A" textLength="369.6" lengthAdjust="spacing">Open to collaborate — let's build something.</text>
+        <g class="cover t3"><rect x="98" y="300" width="383.6" height="22" fill="#F1F5F9"/><rect class="caret" x="99" y="303" width="8" height="16" fill="#2563EB"/></g>
       </g>
     </g>
   </g>
   <g class="in" style="animation-delay:.3s">
-    <rect x="616" y="44" width="330" height="244" rx="6" fill="#FFFFFF" stroke="#D4D4D4"/>
-    <path d="M616 50 a6 6 0 0 1 6 -6 H940 a6 6 0 0 1 6 6 V76 H616 Z" fill="#F5F5F5"/>
-    <line x1="616" y1="76" x2="946" y2="76" stroke="#D4D4D4"/>
-    <text class="mono" x="632" y="65" font-size="11.5" font-weight="700" letter-spacing="2" fill="#525252">STATUS</text>
-    <circle class="live" cx="888" cy="61" r="3.5" fill="#0A0A0A"/>
-    <circle cx="888" cy="61" r="3.5" fill="#0A0A0A"/>
-    <text class="mono" x="930" y="65" font-size="11" font-weight="700" letter-spacing="1.4" fill="#0A0A0A" text-anchor="end">LIVE</text>
-    <text class="mono log g0" x="634" y="108" font-size="12.5" fill="#0A0A0A"><tspan font-weight="700">$</tspan> whoami</text>
-<text class="mono log g1" x="634" y="134" font-size="12.5" fill="#0A0A0A"><tspan>→</tspan> jeslito · developer · UTC+8</text>
-<text class="mono log g2" x="634" y="160" font-size="12.5" fill="#0A0A0A"><tspan>✓</tspan> full-stack <tspan fill="#8A8A8A">......</tspan> react · node · php</text>
-<text class="mono log g3" x="634" y="186" font-size="12.5" fill="#0A0A0A"><tspan>✓</tspan> mobile <tspan fill="#8A8A8A">..........</tspan> flutter · expo</text>
-<text class="mono log g4" x="634" y="212" font-size="12.5" fill="#0A0A0A"><tspan>✓</tspan> iot <tspan fill="#8A8A8A">.............</tspan> mqtt · influxdb</text>
-<text class="mono log g5" x="634" y="238" font-size="12.5" fill="#0A0A0A"><tspan>✓</tspan> security <tspan fill="#8A8A8A">........</tspan> linux · networking</text>
-<text class="mono log g6" x="634" y="264" font-size="12.5" fill="#0A0A0A"><tspan>●</tspan> <tspan font-weight="700">OPEN TO COLLABORATE</tspan> · UTC+8</text>
+    <rect x="616" y="44" width="330" height="244" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <path d="M616 50 a6 6 0 0 1 6 -6 H940 a6 6 0 0 1 6 6 V76 H616 Z" fill="#F1F5F9"/>
+    <line x1="616" y1="76" x2="946" y2="76" stroke="#CBD5E1"/>
+    <text class="mono" x="632" y="65" font-size="11.5" font-weight="700" letter-spacing="2" fill="#475569">STATUS</text>
+    <circle class="live" cx="888" cy="61" r="3.5" fill="#38BDF8"/>
+    <circle cx="888" cy="61" r="3.5" fill="#2563EB"/>
+    <text class="mono" x="930" y="65" font-size="11" font-weight="700" letter-spacing="1.4" fill="#2563EB" text-anchor="end">LIVE</text>
+    <text class="mono log g0" x="634" y="108" font-size="12.5" fill="#0F172A"><tspan font-weight="700" fill="#2563EB">$</tspan> whoami</text>
+<text class="mono log g1" x="634" y="134" font-size="12.5" fill="#0F172A"><tspan fill="#2563EB">→</tspan> jeslito · developer · UTC+8</text>
+<text class="mono log g2" x="634" y="160" font-size="12.5" fill="#0F172A"><tspan fill="#2563EB">✓</tspan> full-stack <tspan fill="#64748B">......</tspan> react · node · php</text>
+<text class="mono log g3" x="634" y="186" font-size="12.5" fill="#0F172A"><tspan fill="#2563EB">✓</tspan> mobile <tspan fill="#64748B">..........</tspan> flutter · expo</text>
+<text class="mono log g4" x="634" y="212" font-size="12.5" fill="#0F172A"><tspan fill="#2563EB">✓</tspan> iot <tspan fill="#64748B">.............</tspan> mqtt · influxdb</text>
+<text class="mono log g5" x="634" y="238" font-size="12.5" fill="#0F172A"><tspan fill="#2563EB">✓</tspan> security <tspan fill="#64748B">........</tspan> linux · networking</text>
+<text class="mono log g6" x="634" y="264" font-size="12.5" fill="#0F172A"><tspan fill="#2563EB">●</tspan> <tspan font-weight="700">OPEN TO COLLABORATE</tspan> · UTC+8</text>
   </g>
 </svg>
